@@ -21,30 +21,30 @@ namespace HelloWorld
     {
         static void Main(string[] args)
         {
-            //Console.WriteLine("Hello World");
-            //byte number = 2;
-            //int count = 10;
-            //float totalPrice = 20.78f;
-            //char character = 'A';
-            //string firstName = "Zaid";
-            //bool isWorking = false;
+            Console.WriteLine("Hello World");
+            byte number = 2;
+            int count = 10;
+            float totalPrice = 20.78f;
+            char character = 'A';
+            string firstName = "Zaid";
+            bool isWorking = false;
 
-            //var number2 = 2;
-            //var character2 = 'B';
+            var number2 = 2;
+            var character2 = 'B';
 
-            //Console.WriteLine(number);
-            //Console.WriteLine(count);
-            //Console.WriteLine(totalPrice);
-            //Console.WriteLine(character);
-            //Console.WriteLine(firstName);
-            //Console.WriteLine(isWorking);
-            //Console.WriteLine(number2);
-            //Console.WriteLine(character2);
+            Console.WriteLine(number);
+            Console.WriteLine(count);
+            Console.WriteLine(totalPrice);
+            Console.WriteLine(character);
+            Console.WriteLine(firstName);
+            Console.WriteLine(isWorking);
+            Console.WriteLine(number2);
+            Console.WriteLine(character2);
 
-            //Console.WriteLine("{0} {1}", byte.MinValue, byte.MaxValue);
+            Console.WriteLine("{0} {1}", byte.MinValue, byte.MaxValue);
 
-            //const float Pi = 3.14f;
-            //Console.WriteLine(Pi);
+            const float Pi = 3.14f;
+            Console.WriteLine(Pi);
 
             //implicit type conversion
             //byte b = 1;
@@ -954,6 +954,8 @@ c:\folder3\folder4";
             // F10 -> Step Over
             // F11 -> Step Into
             // Shift+F11 -> Step Out
+
+            //Added Single line of Comment
 
         }
 
