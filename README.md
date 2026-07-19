@@ -4,17 +4,31 @@ This repository contains my C# Fundamentals practice programs created while lear
 
 The project includes examples of:
 
-- Variables and Data Types
+- Variables and Constants
+- Type Conversions
 - Operators
-- Control Statements
-- Loops
-- Methods
-- Classes and Objects
-- Enums
-- Strings
+- Classes
+- Structs
 - Arrays
-- File Handling
-- Basic OOP Concepts
+- Strings
+- StringBuilder
+- Enums
+- Reference Types and Value Types
+- Conditional Statements
+- if/Else
+- Switch/Case
+- For Loops
+- Foreach Loops
+- While Loops
+- Random Class
+- Arrays and Lists
+- DateTime
+- TimeSpan
+- Working with Text
+- System.IO Namespace
+- File and FileInfo
+- Directory and DirectoryInfo
+- Path
 - And many other C# fundamentals.
 
 ---
